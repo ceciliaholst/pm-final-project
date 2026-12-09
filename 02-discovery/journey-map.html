@@ -1,0 +1,317 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Future State Journey – Fleet Coordinator</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 32px;
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      color: #263445;
+      line-height: 1.5;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h1 {
+      margin-bottom: 8px;
+      color: #183153;
+    }
+
+    .subtitle {
+      color: #64748b;
+      margin-bottom: 28px;
+    }
+
+    .journey-overview {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin: 28px 0;
+    }
+
+    .journey-step {
+      padding: 18px;
+      text-align: center;
+      background: #183153;
+      color: white;
+      border-radius: 10px;
+      position: relative;
+    }
+
+    .journey-step strong {
+      display: block;
+      font-size: 18px;
+      margin-bottom: 5px;
+    }
+
+    .journey-step span {
+      font-size: 13px;
+      color: #dce8f5;
+    }
+
+    .transformation {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 28px;
+      border-left: 5px solid #27836b;
+    }
+
+    .transformation p {
+      margin: 6px 0;
+    }
+
+    .stage {
+      background: white;
+      border-radius: 10px;
+      padding: 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+
+    .stage h2 {
+      margin-top: 0;
+      color: #183153;
+    }
+
+    .stage h3 {
+      font-size: 15px;
+      margin-bottom: 5px;
+      color: #27836b;
+    }
+
+    .stage p {
+      margin-top: 4px;
+    }
+
+    .action-list {
+      padding-left: 20px;
+    }
+
+    .action-list li {
+      margin-bottom: 8px;
+    }
+
+    .advantages {
+      background: #e8f1f8;
+      padding: 24px;
+      border-radius: 10px;
+      margin-top: 30px;
+    }
+
+    .advantages h2 {
+      color: #183153;
+      margin-top: 0;
+    }
+
+    .advantages li {
+      margin-bottom: 12px;
+    }
+
+    .outcome {
+      margin-top: 24px;
+      padding: 20px;
+      text-align: center;
+      background: #183153;
+      color: white;
+      border-radius: 10px;
+    }
+
+    @media (max-width: 700px) {
+      body {
+        padding: 16px;
+      }
+
+      .journey-overview {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 420px) {
+      .journey-overview {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="container">
+
+    <h1>Future State Journey</h1>
+    <p class="subtitle">
+      Persona: Fleet Coordinator | A simpler, faster and more reliable fleet management experience
+    </p>
+
+    <section class="transformation">
+      <h2>Journey Transformation</h2>
+      <p><strong>Today:</strong> Complex menus, slow workflows, fragmented communication and manual tracking.</p>
+      <p><strong>Future:</strong> One intuitive platform, streamlined workflows and accurate real-time information.</p>
+    </section>
+
+    <section class="journey-overview">
+      <div class="journey-step">
+        <strong>01. ACCESS</strong>
+        <span>Find core functions</span>
+      </div>
+      <div class="journey-step">
+        <strong>02. COORDINATE</strong>
+        <span>Assign and manage routes</span>
+      </div>
+      <div class="journey-step">
+        <strong>03. COMPLETE</strong>
+        <span>Manage compliance and handoffs</span>
+      </div>
+      <div class="journey-step">
+        <strong>04. CONTROL</strong>
+        <span>Review operational performance</span>
+      </div>
+    </section>
+
+    <section class="stage">
+      <h2>1. ACCESS – Start the Working Day</h2>
+
+      <h3>User Action</h3>
+      <p>
+        Opens a simplified dashboard displaying today's fleet, essential functions
+        and important operational alerts.
+      </p>
+
+      <h3>Internal State</h3>
+      <p>Confident and organised, knowing where to find the information needed.</p>
+
+      <h3>Pain Point Addressed</h3>
+      <p>
+        Complex navigation, buried core functions and information overload.
+      </p>
+
+      <h3>Action → Benefit</h3>
+      <ul class="action-list">
+        <li>Open dashboard → Access fleet information immediately.</li>
+        <li>Find core functions → Avoid unnecessary navigation.</li>
+        <li>View operational alerts → Identify issues early.</li>
+      </ul>
+    </section>
+
+    <section class="stage">
+      <h2>2. COORDINATE – Assign and Manage Routes</h2>
+
+      <h3>User Action</h3>
+      <p>
+        Reviews optimised routes, assigns drivers and communicates route changes
+        through one integrated workflow.
+      </p>
+
+      <h3>Internal State</h3>
+      <p>In control and confident that drivers receive accurate instructions.</p>
+
+      <h3>Pain Point Addressed</h3>
+      <p>
+        Slow route assignment, unreliable routing and delayed updates between
+        dispatchers and drivers.
+      </p>
+
+      <h3>Action → Benefit</h3>
+      <ul class="action-list">
+        <li>Review optimised routes → Reduce manual planning.</li>
+        <li>Assign drivers instantly → Eliminate repetitive coordination.</li>
+        <li>Notify drivers automatically → Prevent outdated instructions.</li>
+      </ul>
+    </section>
+
+    <section class="stage">
+      <h2>3. COMPLETE – Manage Compliance and Handoffs</h2>
+
+      <h3>User Action</h3>
+      <p>
+        Uses guided, simplified checklists to complete compliance tasks and
+        manage shift handoffs efficiently.
+      </p>
+
+      <h3>Internal State</h3>
+      <p>Relieved and reassured that tasks are completed accurately and on time.</p>
+
+      <h3>Pain Point Addressed</h3>
+      <p>
+        Time-consuming compliance checks, incomplete workflows and inefficient
+        shift handoffs.
+      </p>
+
+      <h3>Action → Benefit</h3>
+      <ul class="action-list">
+        <li>Follow simplified checklists → Complete compliance faster.</li>
+        <li>Capture information once → Eliminate duplicate entry.</li>
+        <li>Share handoffs automatically → Ensure shift continuity.</li>
+      </ul>
+    </section>
+
+    <section class="stage">
+      <h2>4. CONTROL – Review Operational Performance</h2>
+
+      <h3>User Action</h3>
+      <p>
+        Reviews delivery performance, verifies fleet data and generates daily
+        reports from one unified platform.
+      </p>
+
+      <h3>Internal State</h3>
+      <p>Empowered and confident when making operational decisions.</p>
+
+      <h3>Pain Point Addressed</h3>
+      <p>
+        Manual reporting, fragmented records and unreliable delivery tracking.
+      </p>
+
+      <h3>Action → Benefit</h3>
+      <ul class="action-list">
+        <li>View synchronised statuses → Trust operational data.</li>
+        <li>Generate reports automatically → Reduce administration.</li>
+        <li>Review performance insights → Identify inefficiencies.</li>
+      </ul>
+    </section>
+
+    <section class="advantages">
+      <h2>3 Competitive Advantages Over Manual Workarounds</h2>
+      <ol>
+        <li>
+          <strong>Faster Everyday Operations:</strong>
+          Replace WhatsApp messages, phone calls and repetitive manual tasks
+          with streamlined workflows.
+        </li>
+        <li>
+          <strong>One Trusted Source of Truth:</strong>
+          Replace paper manifests, screenshots and fragmented updates with
+          accurate, synchronised information.
+        </li>
+        <li>
+          <strong>Simplified User Experience:</strong>
+          Replace complex menus and disconnected tools with an intuitive,
+          role-focused platform.
+        </li>
+      </ol>
+    </section>
+
+    <section class="outcome">
+      <h2>Strategic Outcome</h2>
+      <p>
+        Fleet Coordinators spend less time managing the system and more time
+        managing their fleet — improving productivity, operational trust
+        and customer experience.
+      </p>
+    </section>
+
+  </main>
+</body>
+</html>
