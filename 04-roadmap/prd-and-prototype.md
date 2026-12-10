@@ -1,14 +1,22 @@
-# PRD & Prototype Sprint
+# Roadmap, PRD & Prototype (Module 4)
 
-> **Module 4 · Lab 2.** Repo file `04-roadmap/prd-and-prototype.md` — part of your submission.
-> Do the lab in the **Module 4 · Exercise 2 Guide** (linked from the Module 4 deck), then click **⬇ Download .md** — it saves as this exact file. Commit it here.
-> It deepens the top feature from your `roadmap-prd-prototype.md` and feeds the **Roadmap, PRD & Prototype** slide of your Module 6 deck.
+## Your strategic anchors
+- **Persona (M2), who are you solving for?:** Fleet coordinator
+- **Primary success metric (M3), your leading indicator:** Average time fleet coordinators take to complete their core daily workflow, from opening the fleet dashboard to completing the daily report.
+- **Moment of misery (M2), the specific friction blocking the goal:** Complex system which is not reliable in their daily work.
+- **Guardrail metric (M3), what must not drop or break:** % of users finalising all the steps in the route planning without manual workaround.
 
-## Responses
+## Scan the backlog & set a human baseline
+- **My instinctive “quick wins” before touching the AI (2 to 3 feature IDs + why):** B1, will save a lot of time. 
+B2, will contribute to finalising all the steps in their daily work in a smooth way. 
+B3, time saving, will also contribute to the success metric.
 
-- **The "Now" feature I'm scoping (name + one-line core description):** _(not filled in)_
-- **My finalized Must-Haves (after overriding the AI):** _(not filled in)_
-- **What I demoted from Must → Should/Won't, and why:** _(not filled in)_
-- **One thing my PRD makes explicit that a vague brief would have missed:** _(not filled in)_
-- **Where the prototype revealed a gap in my PRD logic (what I updated):** _(not filled in)_
-- **My shareable prototype URL:** _(not filled in)_
+## Audit, override & decide
+- **Where did you override the AI? (feature + old vs. new score + why):** The AI came up with good and reliable suggestion also considering effort which I did not consider.
+- **Did the AI over-value a Sales/Eng request your M2 interviews don’t support?:** No
+- **Did it underweight something your M3 cohort/funnel data strongly supports?:** No
+
+## Generate your interactive roadmap
+- **My “Now” lane (this sprint), the 2 to 3 quick wins I’ll build first:** yes
+- **What I cut, and the “no” I’m protecting the scope from:** yes
+- **Prototype/roadmap screenshot link (paste into your deliverables):** https://github.com/ceciliaholst/pm-final-project/blob/main/04-roadmap/roadmap.html
