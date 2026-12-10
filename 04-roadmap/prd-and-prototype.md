@@ -1,22 +1,19 @@
-# Roadmap, PRD & Prototype (Module 4)
+# PRD & Prototype Sprint (Module 4)
 
-## Your strategic anchors
-- **Persona (M2), who are you solving for?:** Fleet coordinator
-- **Primary success metric (M3), your leading indicator:** Average time fleet coordinators take to complete their core daily workflow, from opening the fleet dashboard to completing the daily report.
-- **Moment of misery (M2), the specific friction blocking the goal:** Complex system which is not reliable in their daily work.
-- **Guardrail metric (M3), what must not drop or break:** % of users finalising all the steps in the route planning without manual workaround.
+## Pick & scope with MoSCoW
+- **The “Now” feature I’m scoping (name + one-line core description):** One-Click Compliance Checklist - Collapse the 14.6-min compliance step into a smart pre-filled form
+- **My finalized Must-Haves (after overriding the AI):** M1	Pre-filled compliance data	Automatically populate checklist fields using existing, available fleet, vehicle and driver records. Coordinators should not need to re-enter information already stored in RouteLogic.
+M2	Single-screen checklist	Display all required compliance checks in one clear, consolidated view without navigating multiple menus or screens.
+M3	One-click completion of valid checks	Allow coordinators to confirm pre-filled checks together in one action, rather than completing repetitive fields individually.
+M4	Clear outstanding requirements	Highlight missing, expired or incomplete compliance information so coordinators can identify exactly what still needs attention.
+M5	Save and submit compliance records	Save completed checklist information against the relevant driver, vehicle and date, with a clear confirmation that submission succeeded.
+M6	Validation and error handling	Prevent incomplete or invalid mandatory records from being submitted, explain what needs correcting and preserve entered information if an error occurs.
+M7	Reliable access to the checklist	Make the checklist accessible from the coordinator's core daily workflow without requiring unnecessary navigation.
+- **What I demoted from Must → Should/Won’t, and why:** _(not filled in)_
 
-## Scan the backlog & set a human baseline
-- **My instinctive “quick wins” before touching the AI (2 to 3 feature IDs + why):** B1, will save a lot of time. 
-B2, will contribute to finalising all the steps in their daily work in a smooth way. 
-B3, time saving, will also contribute to the success metric.
+## Generate your Simplified PRD
+- **One thing my PRD makes explicit that a vague brief would have missed:** _(not filled in)_
 
-## Audit, override & decide
-- **Where did you override the AI? (feature + old vs. new score + why):** The AI came up with good and reliable suggestion also considering effort which I did not consider.
-- **Did the AI over-value a Sales/Eng request your M2 interviews don’t support?:** No
-- **Did it underweight something your M3 cohort/funnel data strongly supports?:** No
-
-## Generate your interactive roadmap
-- **My “Now” lane (this sprint), the 2 to 3 quick wins I’ll build first:** yes
-- **What I cut, and the “no” I’m protecting the scope from:** yes
-- **Prototype/roadmap screenshot link (paste into your deliverables):** https://github.com/ceciliaholst/pm-final-project/blob/main/04-roadmap/roadmap.html
+## Prompt-to-prototype sprint
+- **Where did the prototype reveal a gap in my PRD logic? (what I had to update):** _(not filled in)_
+- **My prototype, as a link or a screenshot (publish or share from your tool; in Lovable that is Share → Share Preview, in Bolt Publish → Web. No share URL? Screenshot the working flow):** https://prd-prototype-builde-q3or.bolt.host
