@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RouteLogic Velocity | Feature Prioritisation & Roadmap</title>
+<style>
+:root {
+  --navy:#172b4d; --blue:#2864dc; --light-blue:#edf3ff;
+  --green:#16845b; --light-green:#e8f6ef; --orange:#bd741b;
+  --light-orange:#fff3df; --red:#bd4b4b; --light-red:#fff0ef;
+  --purple:#7653b8; --light-purple:#f2edfc; --ink:#253247;
+  --muted:#68778b; --line:#e2e8f0; --bg:#f5f7fb;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,Arial,sans-serif;line-height:1.55}
+.container{max-width:1100px;margin:auto;padding:38px 24px 60px}
+header{background:linear-gradient(125deg,#172b4d,#2859a8);color:white;padding:38px;border-radius:20px;margin-bottom:32px}
+.eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:700;opacity:.8}
+h1{font-size:34px;margin:8px 0;line-height:1.2}
+header p{max-width:680px;color:#e0eaff;margin-bottom:0}
+section{margin:34px 0}
+.section-heading{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.section-number{background:var(--navy);color:white;width:32px;height:32px;border-radius:10px;display:grid;place-items:center;font-weight:700}
+h2{font-size:22px;margin:0;color:var(--navy)}
+h3{margin:0 0 8px;font-size:16px}
+.subtext{color:var(--muted);font-size:14px;margin:4px 0 18px}
+.card{background:white;border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:0 3px 12px rgba(20,40,70,.035)}
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;min-width:700px}
+th{background:#f0f3f8;color:#536176;text-align:left;font-size:12px;text-transform:uppercase;letter-spacing:.5px;padding:13px 12px}
+td{padding:13px 12px;border-bottom:1px solid var(--line);font-size:14px}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:700;color:var(--blue)}
+.pill{display:inline-block;padding:4px 9px;border-radius:20px;font-size:11px;font-weight:700;white-space:nowrap}
+.quick,.now{background:var(--light-green);color:var(--green)}
+.major,.next{background:var(--light-blue);color:var(--blue)}
+.fill{background:var(--light-purple);color:var(--purple)}
+.sinker,.cut{background:var(--light-red);color:var(--red)}
+.later{background:var(--light-orange);color:var(--orange)}
+.roadmap{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.phase{border-radius:16px;padding:20px;background:white;border:1px solid var(--line);border-top:5px solid var(--blue)}
+.now-phase{border-top-color:var(--green)}.next-phase{border-top-color:var(--blue)}
+.later-phase{border-top-color:var(--orange)}.cut-phase{border-top-color:var(--red)}
+.phase-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:14px}
+.phase h3{font-size:18px;color:var(--navy)}
+.phase-meta{font-size:12px;color:var(--muted)}
+.feature{border-top:1px solid var(--line);padding:13px 0 2px;margin-top:10px}
+.feature strong{display:block;font-size:14px;margin-bottom:3px}
+.feature p{font-size:13px;color:var(--muted);margin:0}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.metric{background:white;border:1px solid var(--line);border-radius:15px;padding:20px}
+.metric-label{color:var(--muted);font-size:13px;min-height:40px}
+.metric-values{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:12px 0}
+.baseline{color:var(--muted);font-size:14px;text-decoration:line-through}
+.target{font-size:26px;font-weight:800;color:var(--green)}
+.metric-note{font-size:12px;color:var(--muted)}
+.callout{background:var(--light-blue);border:1px solid #d6e3ff;border-radius:15px;padding:22px}
+.callout strong{color:var(--navy)}
+.checklist{padding-left:20px;margin:8px 0 0}
+.checklist li{margin:9px 0}
+.quote{border-left:4px solid var(--blue);padding:18px 22px;background:white;border-radius:0 14px 14px 0;color:#42516a;font-size:15px}
+footer{color:var(--muted);font-size:12px;text-align:center;padding-top:22px;border-top:1px solid var(--line)}
+@media(max-width:720px){.container{padding:20px 14px 40px}header{padding:26px 22px}h1{font-size:27px}.roadmap,.metrics{grid-template-columns:1fr}.section-heading{align-items:flex-start}}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+  <div class="eyebrow">RouteLogic · Initiative Velocity</div>
+  <h1>Feature Prioritisation &amp; Roadmap</h1>
+  <p>Reclaim operational simplicity by reducing compliance friction and making everyday fleet operations faster, clearer and more reliable.</p>
+</header>
+
+<section>
+  <div class="section-heading"><div class="section-number">1</div><h2>Feature prioritisation</h2></div>
+  <p class="subtext">Features scored by expected value and implementation effort.</p>
+  <div class="card table-wrap">
+    <table>
+      <thead><tr><th>ID</th><th>Feature</th><th>Value</th><th>Effort</th><th>Quadrant</th><th>Decision</th></tr></thead>
+      <tbody>
+        <tr><td>B1</td><td>One-Click Compliance Checklist</td><td>5</td><td>2</td><td><span class="pill quick">Quick Win</span></td><td><span class="pill now">Now</span></td></tr>
+        <tr><td>B2</td><td>Smart Daily Report Auto-Fill</td><td>4</td><td>3</td><td><span class="pill major">Major Project</span></td><td><span class="pill next">Next</span></td></tr>
+        <tr><td>B3</td><td>Shift Handoff Wizard</td><td>4</td><td>4</td><td><span class="pill major">Major Project</span></td><td><span class="pill later">Later</span></td></tr>
+        <tr><td>B4</td><td>Mobile-First Coordinator Dashboard</td><td>3</td><td>3</td><td><span class="pill fill">Fill-In</span></td><td><span class="pill later">Later</span></td></tr>
+        <tr><td>B5</td><td>Step Progress Indicator</td><td>5</td><td>2</td><td><span class="pill quick">Quick Win</span></td><td><span class="pill now">Now</span></td></tr>
+        <tr><td>B6</td><td>Driver Alert Notifications</td><td>3</td><td>4</td><td><span class="pill sinker">Time Sinker</span></td><td><span class="pill later">Reassess</span></td></tr>
+        <tr><td>B7</td><td>Contextual AI ETA Display</td><td>2</td><td>3</td><td><span class="pill sinker">Time Sinker</span></td><td><span class="pill cut">Cut</span></td></tr>
+        <tr><td>B8</td><td>Fleet Analytics Manager View</td><td>2</td><td>4</td><td><span class="pill sinker">Time Sinker</span></td><td><span class="pill cut">Cut</span></td></tr>
+        <tr><td>B9</td><td>Compliance Audit Trail Export</td><td>4</td><td>2</td><td><span class="pill quick">Quick Win</span></td><td><span class="pill now">Now*</span></td></tr>
+        <tr><td>B10</td><td>In-App Coordinator Training</td><td>2</td><td>4</td><td><span class="pill sinker">Time Sinker</span></td><td><span class="pill later">Later</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="subtext">*B9 is included in the pilot subject to validation of audit requirements and delivery scope.</p>
+</section>
+
+<section>
+  <div class="section-heading"><div class="section-number">2</div><h2>Roadmap</h2></div>
+  <p class="subtext">A phased approach that protects the four-week pilot while creating a path for future improvements.</p>
+  <div class="roadmap">
+    <div class="phase now-phase">
+      <div class="phase-top"><div><h3>NOW · Pilot</h3><div class="phase-meta">Weeks 1–4 · 3 customer accounts</div></div><span class="pill now">Priority 1</span></div>
+      <div class="feature"><strong>B1 · One-Click Compliance Checklist</strong><p>Reduce compliance completion time with a simplified, pre-filled workflow.</p></div>
+      <div class="feature"><strong>B5 · Step Progress Indicator</strong><p>Show coordinators where they are and what action comes next.</p></div>
+      <div class="feature"><strong>B9 · Compliance Audit Trail Export</strong><p>Make compliance records easier to access and share, subject to feasibility.</p></div>
+    </div>
+    <div class="phase next-phase">
+      <div class="phase-top"><div><h3>NEXT · General Availability</h3><div class="phase-meta">Weeks 5–8</div></div><span class="pill next">Next release</span></div>
+      <div class="feature"><strong>B2 · Smart Daily Report Auto-Fill</strong><p>Reduce repetitive reporting and manual data entry.</p></div>
+    </div>
+    <div class="phase later-phase">
+      <div class="phase-top"><div><h3>LATER · Reassess</h3><div class="phase-meta">Following releases</div></div><span class="pill later">Future scope</span></div>
+      <div class="feature"><strong>B3 · Shift Handoff Wizard</strong><p>Improve continuity between shifts.</p></div>
+      <div class="feature"><strong>B4 · Mobile-First Coordinator Dashboard</strong><p>Make core coordinator functions easier to access.</p></div>
+      <div class="feature"><strong>B6 · Driver Alert Notifications</strong><p>Improve communication around route changes and compliance flags.</p></div>
+      <div class="feature"><strong>B10 · In-App Coordinator Training</strong><p>Support onboarding and feature discovery.</p></div>
+    </div>
+    <div class="phase cut-phase">
+      <div class="phase-top"><div><h3>CUT · Out of Scope</h3><div class="phase-meta">Not prioritised for Velocity</div></div><span class="pill cut">Removed</span></div>
+      <div class="feature"><strong>B7 · Contextual AI ETA Display</strong><p>Does not address the initiative's most urgent workflow friction.</p></div>
+      <div class="feature"><strong>B8 · Fleet Analytics Manager View</strong><p>Manager reporting is already performing well relative to the coordinator experience.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-heading"><div class="section-number">3</div><h2>Success metrics</h2></div>
+  <p class="subtext">Proposed pilot targets compared with the current measured baseline.</p>
+  <div class="metrics">
+    <div class="metric"><div class="metric-label">Compliance completion time</div><div class="metric-values"><span class="baseline">14.6 min</span><span>→</span><span class="target">≤5 min</span></div><div class="metric-note">Longer-term benchmark: 3 minutes.</div></div>
+    <div class="metric"><div class="metric-label">Total daily workflow completion time</div><div class="metric-values"><span class="baseline">45.3 min</span><span>→</span><span class="target">≤31.7 min</span></div><div class="metric-note">Proposed reduction of approximately 30%.</div></div>
+    <div class="metric"><div class="metric-label">Core workflow completed without manual workaround</div><div class="metric-values"><span class="baseline">Baseline TBD</span><span>→</span><span class="target">≥95%</span></div><div class="metric-note">Measure across the entire defined workflow.</div></div>
+  </div>
+</section>
+
+<section>
+  <div class="section-heading"><div class="section-number">4</div><h2>Pilot considerations</h2></div>
+  <div class="card"><ul class="checklist">
+    <li>Confirm B1 can use existing compliance data without major backend changes.</li>
+    <li>Keep B5 lightweight by using existing workflow states.</li>
+    <li>Validate B9's audit and PDF requirements with Legal and CS before including it.</li>
+    <li>If capacity is tight, prioritise B1 first, B5 second, and defer B9.</li>
+  </ul></div>
+</section>
+
+<section>
+  <div class="section-heading"><div class="section-number">5</div><h2>Strategic justification</h2></div>
+  <div class="quote">The Velocity roadmap prioritises improvements that directly address the biggest sources of friction in the Fleet Coordinator's daily workflow. The initial four-week pilot focuses on simplifying compliance checks, improving workflow visibility and making compliance records easier to access. These features target the most time-consuming part of the current process while remaining focused on achievable improvements within the available team capacity. Subsequent releases will address reporting and shift handoffs, while lower-priority features that do not directly support the initiative's primary goal will be deferred or removed. Success will be measured through reduced daily workflow completion time and a higher percentage of coordinators completing their work without manual workarounds.</div>
+</section>
+
+<div class="callout"><strong>Main recommendation</strong><p>Keep B1 as the non-negotiable pilot feature. It addresses the clearest measured pain point: compliance currently takes 14.6 minutes against a 3-minute benchmark.</p></div>
+<footer>RouteLogic · Velocity Initiative · Product Prioritisation &amp; Roadmap</footer>
+</div>
+</body>
+</html>
