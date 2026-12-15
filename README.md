@@ -24,7 +24,7 @@ This is a **template repo**. Click **Use this template → Create a new reposito
 
 ## The project in one sentence
 
-_What is your product concept, who is it for, and what's the single bet you're making?_
+_Provide a trusted platform for delivery fleet companies making logistics a joyful experience. By this upgrade users will gain back the trust as the flow will run smooth and seamless.  
 
 ___
 
